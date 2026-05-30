@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(\"----ROOT----\")",
+      "Bash(pio pkg *)",
+      "Bash(~/.platformio/penv/Scripts/pio pkg *)",
+      "PowerShell($p = \"$env:USERPROFILE\\\\.platformio\\\\penv\\\\Scripts\\\\pio.exe\"; if \\(Test-Path $p\\) { \"FOUND: $p\" } else { \"NOT at $p\"; Get-Command pio -ErrorAction SilentlyContinue | Select-Object Source })",
+      "PowerShell(& \"C:\\\\Users\\\\DELL\\\\.platformio\\\\penv\\\\Scripts\\\\pio.exe\" pkg install)",
+      "PowerShell(& \"C:\\\\Users\\\\DELL\\\\.platformio\\\\penv\\\\Scripts\\\\pio.exe\" run)",
+      "PowerShell(& \"C:\\\\Users\\\\DELL\\\\.platformio\\\\penv\\\\Scripts\\\\pio.exe\" run 2>&1)",
+      "PowerShell(& \"C:\\\\Users\\\\DELL\\\\.platformio\\\\penv\\\\Scripts\\\\pio.exe\" pkg install 2>&1)"
+    ]
+  }
+}
